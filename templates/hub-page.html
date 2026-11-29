@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{NAME_NATIVE}} | {{NAME_EN}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="canonical" href="{{URL}}">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="{{NAME_NATIVE}} | {{NAME_EN}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:url" content="{{URL}}">
+<meta property="og:image" content="{{IMAGE}}">
+<style>
+  :root{
+    --navy:#0b2239; --navy-dark:#071829; --gold:#c9a24b; --gold-soft:#e8d9ae;
+    --paper:#faf8f3; --ink:#20242a; --muted:#6b7280; --line:#e5ddcb; --card:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.8}
+  header{background:linear-gradient(180deg,var(--navy),var(--navy-dark));color:#fff;text-align:center;padding:56px 20px 44px}
+  header img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid var(--gold)}
+  header h1{margin:18px 0 2px;font-size:34px}
+  header .latin{margin:0;font-size:20px;color:var(--gold-soft);letter-spacing:2px}
+  header .title{margin:10px 0 0;color:var(--gold);font-size:17px}
+  main{max-width:900px;margin:0 auto;padding:28px 18px 50px}
+  section{margin-top:34px}
+  h2{font-size:23px;border-bottom:2px solid var(--gold);display:inline-block;padding-bottom:4px;margin:0 0 14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .card h3{margin:0 0 6px;font-size:18px;color:var(--navy)}
+  .card p{margin:0 0 8px;color:var(--muted);font-size:15px}
+  .card a{color:var(--navy);font-weight:600;text-decoration:none;word-break:break-all}
+  .card a:hover{color:var(--gold)}
+  footer{text-align:center;color:var(--muted);font-size:14px;padding:26px 16px;border-top:1px solid var(--line)}
+</style>
+<script type="application/ld+json">
+{{SCHEMA_JSON}}
+</script>
+</head>
+<body>
+
+<header>
+  <img src="{{IMAGE}}" alt="{{NAME_EN}}">
+  <h1>{{NAME_NATIVE}}</h1>
+  <p class="latin">{{NAME_EN}}</p>
+  <p class="title">{{JOB_TITLE}}</p>
+</header>
+
+<main>
+  <!-- ===== السيرة | Bio ===== -->
+  <section id="bio">
+    <h2>السيرة</h2>
+{{BIO_HTML}}
+  </section>
+
+  <!-- ===== الأعمال | Works & organizations ===== -->
+  <section id="works">
+    <h2>الأعمال والمنصات</h2>
+    <div class="grid">
+{{WORKS_HTML}}
+    </div>
+  </section>
+
+  <!-- ===== الروابط الرسمية | Official links (sameAs) ===== -->
+  <section id="links">
+    <h2>الروابط الرسمية</h2>
+    <div class="grid">
+{{LINKS_HTML}}
+    </div>
+  </section>
+</main>
+
+<footer>
+  © {{NAME_EN}} — هذه هي الصفحة المركزية الرسمية · This is the official hub page
+</footer>
+
+</body>
+</html>
